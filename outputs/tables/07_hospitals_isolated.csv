@@ -1,0 +1,4 @@
+scenario,hospitals_on_fully_flooded_roads,of_which_emergency,hospitals_unreachable_from_any_origin,of_which_emergency_unreachable
+S1,0,0,0,0
+S2,4,2,11,5
+S3,23,5,22,5

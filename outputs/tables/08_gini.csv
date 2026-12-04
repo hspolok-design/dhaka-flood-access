@@ -1,0 +1,6 @@
+scenario,gini_travel_time,pop_excluded_cut_off,top10pct_share_of_loss
+S0,0.409,0,NA
+S2_slow,0.491,0,0.776
+S2,0.45,1622974.615,0.971
+S3_slow,0.4,0,0.998
+S3,0.404,400207.229,1

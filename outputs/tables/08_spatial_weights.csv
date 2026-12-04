@@ -1,0 +1,5 @@
+outcome,units,weights,mean_neighbours,units_without_neighbour,ids_without_neighbour
+L_S2_slow,73,"queen contiguity, row-standardised",6.47,0,
+L_S3_slow,73,"queen contiguity, row-standardised",6.47,0,
+cut_S2,73,"queen contiguity, row-standardised",6.47,0,
+cut_S3,73,"queen contiguity, row-standardised",6.47,0,

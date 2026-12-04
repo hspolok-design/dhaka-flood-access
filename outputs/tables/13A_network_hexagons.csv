@@ -1,0 +1,20 @@
+measure,value
+Vertices (all),177389
+Vertices outside largest SCC,3665
+Road km (all),5937.232944202798
+Road km outside SCC,103.93063032365171
+Hospitals whose nearest vertex is outside SCC,2
+Origins (with road) whose nearest vertex is outside SCC,40
+Population of those origins,32224.07572664983
+"Of those, reach a hospital on the full graph",3
+Population of origins reaching a hospital on full graph but not counted in SCC,402.39876168343727
+Mean dry time on full graph for those origins (min),7.262089734863787
+Hexagon area (m2),54126.58773647994
+Hexagon side (m),144.33756729734313
+Hexagon flat-to-flat width = centre spacing (m),249.99999999989032
+Hexagons (all),5848
+Hexagons excluded (no road within 500 m),28
+Population excluded,2607.696651950766
+Population excluded (%),0.025369458000887316
+Mean origin snap distance (m),62.31096415953109
+95th percentile snap distance (m),224.2249245742546

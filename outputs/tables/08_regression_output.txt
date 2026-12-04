@@ -1,0 +1,1414 @@
+
+
+====================  L_S2_slow  |  M1 :  L_S2_slow ~ rwi  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.4657 -2.7219 -1.6399  0.1695 21.5524 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    7.364      2.031   3.625  0.00054 ***
+rwi           -3.808      1.712  -2.224  0.02935 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 5.185 on 71 degrees of freedom
+Multiple R-squared:  0.06511,	Adjusted R-squared:  0.05194 
+F-statistic: 4.945 on 1 and 71 DF,  p-value: 0.02935
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 6.4387, p-value = 6.027e-11
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.393653053     -0.016423343      0.004056382 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr      34.1103         1 5.207e-09 ***
+RSlag      38.5308         1 5.390e-10 ***
+adjRSerr    1.0184         1   0.31290    
+adjRSlag    5.4389         1   0.01969 *  
+SARMA      39.5492         2 2.582e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-8.793629 -1.589896 -0.890111  0.096271 17.113654 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept)   3.1291     1.5836  1.9760  0.04816
+rwi          -1.9793     1.2874 -1.5375  0.12418
+
+Rho: 0.74814, LR test value: 30.746, p-value: 2.9412e-08
+Asymptotic standard error: 0.090398
+    z-value: 8.276, p-value: 2.2204e-16
+Wald statistic: 68.493, p-value: < 2.22e-16
+
+Log likelihood: -207.3349 for lag model
+ML residual variance (sigma squared): 15.065, (sigma: 3.8813)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: 422.67, (AIC for lm: 451.42)
+LM test for residual autocorrelation
+test value: 0.14945, p-value: 0.69906
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+            Direct  Indirect     Total
+rwi dy/dx -2.33372 -5.524891 -7.858611
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-8.440770 -1.445666 -1.019968 -0.089433 17.342520 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept)   4.8935     2.4041  2.0355   0.0418
+rwi          -1.2255     1.3631 -0.8991   0.3686
+
+Lambda: 0.7568, LR test value: 29.236, p-value: 6.4069e-08
+Asymptotic standard error: 0.089434
+    z-value: 8.462, p-value: < 2.22e-16
+Wald statistic: 71.606, p-value: < 2.22e-16
+
+Log likelihood: -208.0897 for error model
+ML residual variance (sigma squared): 15.315, (sigma: 3.9134)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: 424.18, (AIC for lm: 451.42)
+
+
+AIC: OLS = 451.4157  SAR = 422.6697  SEM = 424.1794 
+
+
+====================  L_S2_slow  |  M2 :  L_S2_slow ~ rwi + pop_density_k  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-5.8250 -1.9865 -1.2560 -0.0877 20.0240 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    6.87522    1.95133   3.523 0.000755 ***
+rwi            0.22208    2.19615   0.101 0.919744    
+pop_density_k -0.12717    0.04616  -2.755 0.007470 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 4.96 on 70 degrees of freedom
+Multiple R-squared:  0.1566,	Adjusted R-squared:  0.1325 
+F-statistic: 6.498 on 2 and 70 DF,  p-value: 0.00258
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 6.7623, p-value = 6.793e-12
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.404403256     -0.021631292      0.003969231 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr     35.99879         1 1.974e-09 ***
+RSlag     33.91795         1 5.749e-09 ***
+adjRSerr   2.30930         1    0.1286    
+adjRSlag   0.22846         1    0.6327    
+SARMA     36.22725         2 1.359e-08 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-8.26470 -1.71805 -0.34255  0.22682 15.73736 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+               Estimate Std. Error z value Pr(>|z|)
+(Intercept)    3.014629   1.609517  1.8730  0.06107
+rwi            0.389937   1.678581  0.2323  0.81630
+pop_density_k -0.077244   0.036857 -2.0957  0.03610
+
+Rho: 0.71597, LR test value: 27.774, p-value: 1.3637e-07
+Asymptotic standard error: 0.094361
+    z-value: 7.5876, p-value: 3.2641e-14
+Wald statistic: 57.571, p-value: 3.2641e-14
+
+Log likelihood: -205.063 for lag model
+ML residual variance (sigma squared): 14.363, (sigma: 3.7899)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: 420.13, (AIC for lm: 445.9)
+LM test for residual autocorrelation
+test value: 0.7238, p-value: 0.3949
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                         Direct   Indirect      Total
+rwi dy/dx            0.44981934  0.9230411  1.3728605
+pop_density_k dy/dx -0.08910622 -0.1828483 -0.2719545
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-7.81085 -1.50532 -0.57175  0.17729 16.11129 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+               Estimate Std. Error z value Pr(>|z|)
+(Intercept)    5.871727   2.205208  2.6627 0.007752
+rwi            0.826927   1.594378  0.5187 0.604003
+pop_density_k -0.110124   0.045677 -2.4109 0.015912
+
+Lambda: 0.72288, LR test value: 27.201, p-value: 1.8332e-07
+Asymptotic standard error: 0.097593
+    z-value: 7.4071, p-value: 1.2901e-13
+Wald statistic: 54.865, p-value: 1.2912e-13
+
+Log likelihood: -205.3491 for error model
+ML residual variance (sigma squared): 14.433, (sigma: 3.7991)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: 420.7, (AIC for lm: 445.9)
+
+
+AIC: OLS = 445.8997  SAR = 420.1261  SEM = 420.6982 
+
+
+====================  L_S2_slow  |  M3 :  L_S2_slow ~ rwi + pop_density_k + dist_center_km  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.2584 -2.6858 -1.0146  0.9704 19.8033 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    12.04526    2.79153   4.315 5.22e-05 ***
+rwi             0.10580    2.11816   0.050 0.960307    
+pop_density_k  -0.17997    0.04924  -3.655 0.000497 ***
+dist_center_km -0.35072    0.13989  -2.507 0.014529 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 4.782 on 69 degrees of freedom
+Multiple R-squared:  0.227,	Adjusted R-squared:  0.1934 
+F-statistic: 6.754 on 3 and 69 DF,  p-value: 0.0004633
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 5.6665, p-value = 7.289e-09
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+      0.31320150      -0.03348778       0.00374333 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr    21.592670         1 3.371e-06 ***
+RSlag    26.904147         1 2.138e-07 ***
+adjRSerr  0.021755         1   0.88274    
+adjRSlag  5.333232         1   0.02092 *  
+SARMA    26.925902         2 1.423e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-8.47997 -1.54099 -0.51123  0.39677 15.31233 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                Estimate Std. Error z value Pr(>|z|)
+(Intercept)     5.741426   2.328914  2.4653 0.013691
+rwi             0.324531   1.665185  0.1949 0.845477
+pop_density_k  -0.105618   0.040127 -2.6321 0.008486
+dist_center_km -0.171796   0.111250 -1.5442 0.122532
+
+Rho: 0.67993, LR test value: 23.695, p-value: 1.1288e-06
+Asymptotic standard error: 0.10149
+    z-value: 6.6996, p-value: 2.0899e-11
+Wald statistic: 44.885, p-value: 2.0899e-11
+
+Log likelihood: -203.9201 for lag model
+ML residual variance (sigma squared): 14.125, (sigma: 3.7583)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: 419.84, (AIC for lm: 441.54)
+LM test for residual autocorrelation
+test value: 0.055285, p-value: 0.81411
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                         Direct   Indirect      Total
+rwi dy/dx             0.3666380  0.6473064  1.0139444
+pop_density_k dy/dx  -0.1193218 -0.2106650 -0.3299868
+dist_center_km dy/dx -0.1940859 -0.3426624 -0.5367484
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-7.86641 -1.52605 -0.59285  0.19119 16.10030 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                Estimate Std. Error z value Pr(>|z|)
+(Intercept)     6.240273   3.915101  1.5939  0.11096
+rwi             0.823648   1.596997  0.5157  0.60603
+pop_density_k  -0.111887   0.047505 -2.3553  0.01851
+dist_center_km -0.032044   0.285787 -0.1121  0.91072
+
+Lambda: 0.718, LR test value: 20.847, p-value: 4.9739e-06
+Asymptotic standard error: 0.098729
+    z-value: 7.2724, p-value: 3.5305e-13
+Wald statistic: 52.888, p-value: 3.5316e-13
+
+Log likelihood: -205.3439 for error model
+ML residual variance (sigma squared): 14.462, (sigma: 3.8029)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: 422.69, (AIC for lm: 441.54)
+
+
+AIC: OLS = 441.5351  SAR = 419.8401  SEM = 422.6878 
+
+
+====================  L_S3_slow  |  M1 :  L_S3_slow ~ rwi  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.26944 -0.12976 -0.07117  0.03618  0.85604 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)  
+(Intercept) -0.04702    0.08591  -0.547   0.5858  
+rwi          0.16384    0.07242   2.262   0.0267 *
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.2193 on 71 degrees of freedom
+Multiple R-squared:  0.06724,	Adjusted R-squared:  0.0541 
+F-statistic: 5.118 on 1 and 71 DF,  p-value: 0.02674
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 3.819, p-value = 6.7e-05
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.226807559     -0.016423343      0.004056382 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr      11.3233         1 0.0007654 ***
+RSlag      15.2764         1 9.287e-05 ***
+adjRSerr    4.1096         1 0.0426394 *  
+adjRSlag    8.0628         1 0.0045184 ** 
+SARMA      19.3861         2 6.171e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.254264 -0.114777 -0.046366  0.010265  0.790694 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.037737   0.076416 -0.4938   0.6214
+rwi          0.083114   0.063823  1.3023   0.1928
+
+Rho: 0.55168, LR test value: 12.374, p-value: 0.00043531
+Asymptotic standard error: 0.13177
+    z-value: 4.1868, p-value: 2.8291e-05
+Wald statistic: 17.529, p-value: 2.8291e-05
+
+Log likelihood: 14.39523 for lag model
+ML residual variance (sigma squared): 0.037148, (sigma: 0.19274)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -20.79, (AIC for lm: -10.416)
+LM test for residual autocorrelation
+test value: 0.46761, p-value: 0.49409
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+              Direct   Indirect     Total
+rwi dy/dx 0.08902928 0.09636235 0.1853916
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.252599 -0.112968 -0.051288  0.018200  0.799593 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept) 0.064650   0.092012  0.7026   0.4823
+rwi         0.053778   0.067531  0.7963   0.4258
+
+Lambda: 0.57021, LR test value: 11.402, p-value: 0.00073383
+Asymptotic standard error: 0.12953
+    z-value: 4.4022, p-value: 1.0714e-05
+Wald statistic: 19.38, p-value: 1.0714e-05
+
+Log likelihood: 13.90892 for error model
+ML residual variance (sigma squared): 0.037461, (sigma: 0.19355)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -19.818, (AIC for lm: -10.416)
+
+
+AIC: OLS = -10.41629  SAR = -20.79047  SEM = -19.81783 
+
+
+====================  L_S3_slow  |  M2 :  L_S3_slow ~ rwi + pop_density_k  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.26074 -0.12262 -0.07162  0.02482  0.84280 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)
+(Intercept)   -0.037343   0.085940  -0.435    0.665
+rwi            0.083934   0.096722   0.868    0.388
+pop_density_k  0.002521   0.002033   1.240    0.219
+
+Residual standard error: 0.2184 on 70 degrees of freedom
+Multiple R-squared:  0.0873,	Adjusted R-squared:  0.06122 
+F-statistic: 3.348 on 2 and 70 DF,  p-value: 0.04088
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 3.4545, p-value = 0.0002756
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.196011197     -0.021631292      0.003969231 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr       8.4571         1 0.0036363 ** 
+RSlag      11.8710         1 0.0005702 ***
+adjRSerr    3.5037         1 0.0612331 .  
+adjRSlag    6.9176         1 0.0085353 ** 
+SARMA      15.3746         2 0.0004586 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.2572434 -0.1147301 -0.0453485  0.0097361  0.7902384 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                Estimate Std. Error z value Pr(>|z|)
+(Intercept)   -0.0370714  0.0768010 -0.4827   0.6293
+rwi            0.0776570  0.0853889  0.9094   0.3631
+pop_density_k  0.0001942  0.0018014  0.1078   0.9141
+
+Rho: 0.54692, LR test value: 10.798, p-value: 0.0010163
+Asymptotic standard error: 0.13293
+    z-value: 4.1145, p-value: 3.8807e-05
+Wald statistic: 16.929, p-value: 3.8807e-05
+
+Log likelihood: 14.40048 for lag model
+ML residual variance (sigma squared): 0.037188, (sigma: 0.19284)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -18.801, (AIC for lm: -10.003)
+LM test for residual autocorrelation
+test value: 0.47361, p-value: 0.49133
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                          Direct     Indirect        Total
+rwi dy/dx           0.0830579824 0.0883398696 0.1713978520
+pop_density_k dy/dx 0.0002077085 0.0002209172 0.0004286257
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.248831 -0.116721 -0.052508  0.023560  0.799260 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                 Estimate  Std. Error z value Pr(>|z|)
+(Intercept)    0.07156267  0.09446154  0.7576   0.4487
+rwi            0.06545916  0.08218012  0.7965   0.4257
+pop_density_k -0.00067603  0.00222703 -0.3036   0.7615
+
+Lambda: 0.58822, LR test value: 9.8893, p-value: 0.0016624
+Asymptotic standard error: 0.12611
+    z-value: 4.6645, p-value: 3.0944e-06
+Wald statistic: 21.757, p-value: 3.0944e-06
+
+Log likelihood: 13.94634 for error model
+ML residual variance (sigma squared): 0.037234, (sigma: 0.19296)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -17.893, (AIC for lm: -10.003)
+
+
+AIC: OLS = -10.00333  SAR = -18.80096  SEM = -17.89267 
+
+
+====================  L_S3_slow  |  M3 :  L_S3_slow ~ rwi + pop_density_k + dist_center_km  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.29491 -0.14198 -0.02376  0.05286  0.76425 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)    
+(Intercept)     0.2741648  0.1179607   2.324 0.023065 *  
+rwi             0.0769285  0.0895064   0.859 0.393055    
+pop_density_k  -0.0006596  0.0020806  -0.317 0.752177    
+dist_center_km -0.0211317  0.0059111  -3.575 0.000645 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.2021 on 69 degrees of freedom
+Multiple R-squared:  0.2299,	Adjusted R-squared:  0.1964 
+F-statistic: 6.867 on 3 and 69 DF,  p-value: 0.0004087
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 2.9364, p-value = 0.00166
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+      0.14616854      -0.03348778       0.00374333 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter  p.value   
+RSerr       4.7029         1 0.030112 * 
+RSlag       3.7023         1 0.054336 . 
+adjRSerr    5.6351         1 0.017604 * 
+adjRSlag    4.6346         1 0.031334 * 
+SARMA       9.3375         2 0.009384 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.263692 -0.116047 -0.027950  0.049579  0.752565 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                 Estimate Std. Error z value Pr(>|z|)
+(Intercept)     0.1785046  0.1237674  1.4423  0.14923
+rwi             0.0748018  0.0837395  0.8933  0.37171
+pop_density_k  -0.0012684  0.0019474 -0.6513  0.51482
+dist_center_km -0.0146299  0.0064655 -2.2628  0.02365
+
+Rho: 0.37309, LR test value: 3.7734, p-value: 0.052073
+Asymptotic standard error: 0.16123
+    z-value: 2.314, p-value: 0.02067
+Wald statistic: 5.3544, p-value: 0.02067
+
+Log likelihood: 17.09063 for lag model
+ML residual variance (sigma squared): 0.035747, (sigma: 0.18907)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -22.181, (AIC for lm: -20.408)
+LM test for residual autocorrelation
+test value: 8.9186, p-value: 0.0028227
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                           Direct      Indirect        Total
+rwi dy/dx             0.076846001  0.0424720604  0.119318062
+pop_density_k dy/dx  -0.001303089 -0.0007202048 -0.002023293
+dist_center_km dy/dx -0.015029671 -0.0083067573 -0.023336428
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.262193 -0.117605 -0.026672  0.052805  0.744403 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                 Estimate Std. Error z value Pr(>|z|)
+(Intercept)     0.3664964  0.1360410  2.6940 0.007060
+rwi             0.0643466  0.0805820  0.7985 0.424567
+pop_density_k  -0.0020052  0.0021894 -0.9159 0.359745
+dist_center_km -0.0254036  0.0084759 -2.9971 0.002725
+
+Lambda: 0.43376, LR test value: 5.0411, p-value: 0.024753
+Asymptotic standard error: 0.15292
+    z-value: 2.8364, p-value: 0.0045622
+Wald statistic: 8.0453, p-value: 0.0045622
+
+Log likelihood: 17.72447 for error model
+ML residual variance (sigma squared): 0.034787, (sigma: 0.18651)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -23.449, (AIC for lm: -20.408)
+
+
+AIC: OLS = -20.40783  SAR = -22.18127  SEM = -23.44895 
+
+
+====================  cut_S2  |  M1 :  cut_S2 ~ rwi  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.34866 -0.19357 -0.09751  0.15021  0.89775 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.60170    0.10930   5.505 5.54e-07 ***
+rwi         -0.31611    0.09214  -3.431  0.00101 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.279 on 71 degrees of freedom
+Multiple R-squared:  0.1422,	Adjusted R-squared:  0.1301 
+F-statistic: 11.77 on 1 and 71 DF,  p-value: 0.001007
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 8.0077, p-value = 5.843e-16
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.493585707     -0.016423343      0.004056382 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr     53.62704         1 2.424e-13 ***
+RSlag     54.97325         1 1.222e-13 ***
+adjRSerr   0.91129         1    0.3398    
+adjRSlag   2.25750         1    0.1330    
+SARMA     55.88454         2 7.325e-13 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.337039 -0.148059 -0.036331  0.056490  0.554592 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+             Estimate Std. Error z value  Pr(>|z|)
+(Intercept)  0.350806   0.084984  4.1279 3.661e-05
+rwi         -0.250200   0.065652 -3.8110 0.0001384
+
+Rho: 0.76569, LR test value: 40.721, p-value: 1.756e-10
+Asymptotic standard error: 0.080809
+    z-value: 9.4753, p-value: < 2.22e-16
+Wald statistic: 89.781, p-value: < 2.22e-16
+
+Log likelihood: 10.98993 for lag model
+ML residual variance (sigma squared): 0.03771, (sigma: 0.19419)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -13.98, (AIC for lm: 24.741)
+LM test for residual autocorrelation
+test value: 1.1018, p-value: 0.29387
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+              Direct   Indirect     Total
+rwi dy/dx -0.2990248 -0.7687939 -1.067819
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.286637 -0.149704 -0.049862  0.059378  0.546694 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+             Estimate Std. Error z value  Pr(>|z|)
+(Intercept)  0.552621   0.126137  4.3811 1.181e-05
+rwi         -0.240243   0.068639 -3.5001 0.0004651
+
+Lambda: 0.7724, LR test value: 38.234, p-value: 6.2763e-10
+Asymptotic standard error: 0.085519
+    z-value: 9.0319, p-value: < 2.22e-16
+Wald statistic: 81.574, p-value: < 2.22e-16
+
+Log likelihood: 9.746262 for error model
+ML residual variance (sigma squared): 0.038883, (sigma: 0.19719)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -11.493, (AIC for lm: 24.741)
+
+
+AIC: OLS = 24.74106  SAR = -13.97986  SEM = -11.49252 
+
+
+====================  cut_S2  |  M2 :  cut_S2 ~ rwi + pop_density_k  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.40531 -0.16332 -0.07094  0.09201  0.83405 
+
+Coefficients:
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    0.581354   0.107240   5.421 7.96e-07 ***
+rwi           -0.148158   0.120695  -1.228   0.2237    
+pop_density_k -0.005300   0.002537  -2.089   0.0403 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.2726 on 70 degrees of freedom
+Multiple R-squared:  0.1926,	Adjusted R-squared:  0.1695 
+F-statistic: 8.347 on 2 and 70 DF,  p-value: 0.0005609
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 8.3388, p-value < 2.2e-16
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.503729632     -0.021631292      0.003969231 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr     55.85392         1 7.805e-14 ***
+RSlag     50.76219         1 1.043e-12 ***
+adjRSerr   5.26304         1   0.02178 *  
+adjRSlag   0.17131         1   0.67895    
+SARMA     56.02523         2 6.828e-13 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.345932 -0.130276 -0.036068  0.078878  0.550851 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                Estimate Std. Error z value  Pr(>|z|)
+(Intercept)    0.3479342  0.0867529  4.0106 6.056e-05
+rwi           -0.1780582  0.0854299 -2.0843   0.03714
+pop_density_k -0.0023267  0.0018947 -1.2280   0.21944
+
+Rho: 0.74719, LR test value: 37.92, p-value: 7.3696e-10
+Asymptotic standard error: 0.084448
+    z-value: 8.8479, p-value: < 2.22e-16
+Wald statistic: 78.286, p-value: < 2.22e-16
+
+Log likelihood: 11.79746 for lag model
+ML residual variance (sigma squared): 0.037223, (sigma: 0.19293)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -13.595, (AIC for lm: 22.325)
+LM test for residual autocorrelation
+test value: 0.45514, p-value: 0.49991
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                         Direct    Indirect        Total
+rwi dy/dx           -0.20979892 -0.49451530 -0.704314223
+pop_density_k dy/dx -0.00274151 -0.00646199 -0.009203499
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.318945 -0.136961 -0.042348  0.086097  0.542093 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                Estimate Std. Error z value  Pr(>|z|)
+(Intercept)    0.5872893  0.1190685  4.9324 8.124e-07
+rwi           -0.1616687  0.0812460 -1.9899   0.04661
+pop_density_k -0.0042033  0.0023511 -1.7878   0.07381
+
+Lambda: 0.7495, LR test value: 36.881, p-value: 1.2556e-09
+Asymptotic standard error: 0.091229
+    z-value: 8.2156, p-value: 2.2204e-16
+Wald statistic: 67.497, p-value: 2.2204e-16
+
+Log likelihood: 11.27787 for error model
+ML residual variance (sigma squared): 0.037715, (sigma: 0.1942)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -12.556, (AIC for lm: 22.325)
+
+
+AIC: OLS = 22.32535  SAR = -13.59491  SEM = -12.55573 
+
+
+====================  cut_S2  |  M3 :  cut_S2 ~ rwi + pop_density_k + dist_center_km  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-0.3452 -0.1798 -0.0778  0.1547  0.8210 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)     0.887896   0.152265   5.831 1.61e-07 ***
+rwi            -0.155052   0.115536  -1.342  0.18399    
+pop_density_k  -0.008430   0.002686  -3.139  0.00250 ** 
+dist_center_km -0.020795   0.007630  -2.725  0.00813 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.2609 on 69 degrees of freedom
+Multiple R-squared:  0.271,	Adjusted R-squared:  0.2393 
+F-statistic: 8.551 on 3 and 69 DF,  p-value: 6.633e-05
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 7.3241, p-value = 1.203e-13
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+      0.41461792      -0.03348778       0.00374333 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr     37.84032         1 7.678e-10 ***
+RSlag     42.80077         1 6.061e-11 ***
+adjRSerr   0.49934         1   0.47979    
+adjRSlag   5.45979         1   0.01946 *  
+SARMA     43.30011         2 3.958e-10 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.346271 -0.125265 -0.021138  0.078309  0.556405 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                 Estimate Std. Error z value  Pr(>|z|)
+(Intercept)     0.5122182  0.1218696  4.2030 2.634e-05
+rwi            -0.1801876  0.0841641 -2.1409   0.03228
+pop_density_k  -0.0040306  0.0020384 -1.9774   0.04800
+dist_center_km -0.0104393  0.0056280 -1.8549   0.06361
+
+Rho: 0.71391, LR test value: 33.768, p-value: 6.2097e-09
+Asymptotic standard error: 0.091028
+    z-value: 7.8428, p-value: 4.4409e-15
+Wald statistic: 61.509, p-value: 4.4409e-15
+
+Log likelihood: 13.45285 for lag model
+ML residual variance (sigma squared): 0.036111, (sigma: 0.19003)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -14.906, (AIC for lm: 16.862)
+LM test for residual autocorrelation
+test value: 1.9389, p-value: 0.16379
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                          Direct     Indirect       Total
+rwi dy/dx            -0.20759198 -0.422240243 -0.62983222
+pop_density_k dy/dx  -0.00464365 -0.009445142 -0.01408879
+dist_center_km dy/dx -0.01202700 -0.024462813 -0.03648981
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.318088 -0.138588 -0.042897  0.086359  0.542547 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                  Estimate  Std. Error z value Pr(>|z|)
+(Intercept)     0.59626808  0.21296590  2.7998 0.005113
+rwi            -0.16165472  0.08131018 -1.9881 0.046798
+pop_density_k  -0.00424399  0.00243796 -1.7408 0.081719
+dist_center_km -0.00080824  0.01570520 -0.0515 0.958956
+
+Lambda: 0.74753, LR test value: 29.42, p-value: 5.8271e-08
+Asymptotic standard error: 0.091709
+    z-value: 8.1511, p-value: 4.4409e-16
+Wald statistic: 66.44, p-value: 3.3307e-16
+
+Log likelihood: 11.27896 for error model
+ML residual variance (sigma squared): 0.03775, (sigma: 0.19429)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -10.558, (AIC for lm: 16.862)
+
+
+AIC: OLS = 16.86216  SAR = -14.90569  SEM = -10.55792 
+
+
+====================  cut_S3  |  M1 :  cut_S3 ~ rwi  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.064753 -0.025730 -0.011188  0.003354  0.203258 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -0.02742    0.01874  -1.464  0.14774   
+rwi          0.04602    0.01579   2.914  0.00478 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.04782 on 71 degrees of freedom
+Multiple R-squared:  0.1068,	Adjusted R-squared:  0.09421 
+F-statistic: 8.488 on 1 and 71 DF,  p-value: 0.004776
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 4.0373, p-value = 2.704e-05
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.240710712     -0.016423343      0.004056382 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr      12.7541         1 0.0003552 ***
+RSlag      18.2074         1 1.981e-05 ***
+adjRSerr    3.5311         1 0.0602282 .  
+adjRSlag    8.9844         1 0.0027229 ** 
+SARMA      21.7385         2 1.903e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0589051 -0.0205012 -0.0068742  0.0049254  0.1816112 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+             Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.020173   0.016194 -1.2457  0.21286
+rwi          0.025669   0.013691  1.8748  0.06081
+
+Rho: 0.57966, LR test value: 14.658, p-value: 0.00012886
+Asymptotic standard error: 0.12538
+    z-value: 4.6232, p-value: 3.7785e-06
+Wald statistic: 21.374, p-value: 3.7785e-06
+
+Log likelihood: 126.7008 for lag model
+ML residual variance (sigma squared): 0.0016998, (sigma: 0.041228)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -245.4, (AIC for lm: -232.74)
+LM test for residual autocorrelation
+test value: 1.2937, p-value: 0.25536
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+              Direct   Indirect      Total
+rwi dy/dx 0.02775717 0.03331122 0.06106839
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+        Min          1Q      Median          3Q         Max 
+-0.05707513 -0.01996187 -0.00770138  0.00049302  0.18412364 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+              Estimate Std. Error z value Pr(>|z|)
+(Intercept) -0.0006047  0.0202595 -0.0298   0.9762
+rwi          0.0192048  0.0145011  1.3244   0.1854
+
+Lambda: 0.60188, LR test value: 13.076, p-value: 0.00029915
+Asymptotic standard error: 0.12346
+    z-value: 4.8752, p-value: 1.0872e-06
+Wald statistic: 23.767, p-value: 1.0872e-06
+
+Log likelihood: 125.9094 for error model
+ML residual variance (sigma squared): 0.0017259, (sigma: 0.041544)
+Number of observations: 73 
+Number of parameters estimated: 4 
+AIC: -243.82, (AIC for lm: -232.74)
+
+
+AIC: OLS = -232.7432  SAR = -245.4015  SEM = -243.8189 
+
+
+====================  cut_S3  |  M2 :  cut_S3 ~ rwi + pop_density_k  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.061811 -0.028069 -0.007643  0.007154  0.198781 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)  
+(Intercept)   -0.0241486  0.0184525  -1.309   0.1949  
+rwi            0.0190037  0.0207676   0.915   0.3633  
+pop_density_k  0.0008525  0.0004365   1.953   0.0548 .
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.0469 on 70 degrees of freedom
+Multiple R-squared:  0.1529,	Adjusted R-squared:  0.1287 
+F-statistic:  6.32 on 2 and 70 DF,  p-value: 0.002998
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 3.537, p-value = 0.0002024
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+     0.201203444     -0.021631292      0.003969231 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+         statistic parameter   p.value    
+RSerr       8.9111         1 0.0028345 ** 
+RSlag      12.3084         1 0.0004509 ***
+adjRSerr    1.1408         1 0.2854730    
+adjRSlag    4.5382         1 0.0331473 *  
+SARMA      13.4492         2 0.0012010 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0620717 -0.0211732 -0.0072565  0.0057369  0.1813594 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                 Estimate  Std. Error z value Pr(>|z|)
+(Intercept)   -0.01949587  0.01625954 -1.1990   0.2305
+rwi            0.01781128  0.01827673  0.9745   0.3298
+pop_density_k  0.00028488  0.00039046  0.7296   0.4656
+
+Rho: 0.54635, LR test value: 11.268, p-value: 0.00078844
+Asymptotic standard error: 0.13111
+    z-value: 4.167, p-value: 3.0858e-05
+Wald statistic: 17.364, p-value: 3.0858e-05
+
+Log likelihood: 126.9424 for lag model
+ML residual variance (sigma squared): 0.0017037, (sigma: 0.041275)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -243.88, (AIC for lm: -234.62)
+LM test for residual autocorrelation
+test value: 1.5807, p-value: 0.20866
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                          Direct     Indirect        Total
+rwi dy/dx           0.0190466217 0.0202151906 0.0392618123
+pop_density_k dy/dx 0.0003046337 0.0003233239 0.0006279576
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0591390 -0.0211369 -0.0070212  0.0020781  0.1844279 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                 Estimate  Std. Error z value Pr(>|z|)
+(Intercept)   -0.00391781  0.02002405 -0.1957   0.8449
+rwi            0.01306048  0.01776601  0.7351   0.4623
+pop_density_k  0.00034304  0.00047691  0.7193   0.4720
+
+Lambda: 0.56662, LR test value: 9.6496, p-value: 0.0018939
+Asymptotic standard error: 0.1302
+    z-value: 4.352, p-value: 1.3492e-05
+Wald statistic: 18.94, p-value: 1.3492e-05
+
+Log likelihood: 126.1331 for error model
+ML residual variance (sigma squared): 0.0017326, (sigma: 0.041625)
+Number of observations: 73 
+Number of parameters estimated: 5 
+AIC: -242.27, (AIC for lm: -234.62)
+
+
+AIC: OLS = -234.6165  SAR = -243.8847  SEM = -242.2661 
+
+
+====================  cut_S3  |  M3 :  cut_S3 ~ rwi + pop_density_k + dist_center_km  (n =  73  units) ====================
+
+Call:
+lm(formula = fml, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.06700 -0.02434 -0.00597  0.01003  0.18685 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)  
+(Intercept)     0.0231511  0.0264744   0.874   0.3849  
+rwi             0.0179399  0.0200883   0.893   0.3749  
+pop_density_k   0.0003695  0.0004670   0.791   0.4315  
+dist_center_km -0.0032087  0.0013267  -2.419   0.0182 *
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.04536 on 69 degrees of freedom
+Multiple R-squared:  0.2191,	Adjusted R-squared:  0.1852 
+F-statistic: 6.455 on 3 and 69 DF,  p-value: 0.0006463
+
+
+-- Moran's I of OLS residuals --
+
+	Global Moran I for regression residuals
+
+data:  
+model: lm(formula = fml, data = d)
+weights: lw
+
+Moran I statistic standard deviate = 3.6867, p-value = 0.0001136
+alternative hypothesis: greater
+sample estimates:
+Observed Moran I      Expectation         Variance 
+      0.19207434      -0.03348778       0.00374333 
+
+
+-- Lagrange multiplier tests (কোন spatial model লাগবে) --
+	Rao's score (a.k.a Lagrange multiplier) diagnostics for spatial
+	dependence
+data:  
+model: lm(formula = fml, data = d)
+test weights: lw
+ 
+          statistic parameter  p.value   
+RSerr    8.12077259         1 0.004376 **
+RSlag    7.84566087         1 0.005094 **
+adjRSerr 0.27571713         1 0.599522   
+adjRSlag 0.00060541         1 0.980370   
+SARMA    8.12137800         2 0.017237 * 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- SAR (spatial lag) --
+
+Call:lagsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0636214 -0.0217310 -0.0084302  0.0096856  0.1769545 
+
+Type: lag 
+Coefficients: (asymptotic standard errors) 
+                  Estimate  Std. Error z value Pr(>|z|)
+(Intercept)     6.5000e-03  2.5172e-02  0.2582   0.7962
+rwi             1.7371e-02  1.8185e-02  0.9552   0.3395
+pop_density_k   8.8222e-05  4.2361e-04  0.2083   0.8350
+dist_center_km -1.8052e-03  1.3097e-03 -1.3784   0.1681
+
+Rho: 0.47406, LR test value: 7.3043, p-value: 0.0068791
+Asymptotic standard error: 0.14514
+    z-value: 3.2662, p-value: 0.0010901
+Wald statistic: 10.668, p-value: 0.0010901
+
+Log likelihood: 127.9306 for lag model
+ML residual variance (sigma squared): 0.0016857, (sigma: 0.041057)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -243.86, (AIC for lm: -238.56)
+LM test for residual autocorrelation
+test value: 6.278, p-value: 0.012225
+
+
+-- SAR impacts (direct / indirect / total) --
+Impact measures (lag, exact):
+                            Direct      Indirect         Total
+rwi dy/dx             1.820936e-02  1.481819e-02  0.0330275431
+pop_density_k dy/dx   9.248238e-05  7.525917e-05  0.0001677416
+dist_center_km dy/dx -1.892415e-03 -1.539986e-03 -0.0034324010
+
+-- SEM (spatial error) --
+
+Call:errorsarlm(formula = fml, data = d, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0654702 -0.0204179 -0.0087484  0.0086541  0.1747715 
+
+Type: error 
+Coefficients: (asymptotic standard errors) 
+                  Estimate  Std. Error z value Pr(>|z|)
+(Intercept)     4.9415e-02  3.1724e-02  1.5577  0.11931
+rwi             1.2992e-02  1.7441e-02  0.7449  0.45632
+pop_density_k   4.3252e-05  4.8716e-04  0.0888  0.92925
+dist_center_km -4.4730e-03  2.0725e-03 -2.1582  0.03091
+
+Lambda: 0.5141, LR test value: 8.1084, p-value: 0.004406
+Asymptotic standard error: 0.13966
+    z-value: 3.681, p-value: 0.00023232
+Wald statistic: 13.55, p-value: 0.00023232
+
+Log likelihood: 128.3326 for error model
+ML residual variance (sigma squared): 0.0016528, (sigma: 0.040655)
+Number of observations: 73 
+Number of parameters estimated: 6 
+AIC: -244.67, (AIC for lm: -238.56)
+
+
+AIC: OLS = -238.5569  SAR = -243.8611  SEM = -244.6653 

@@ -1,0 +1,7 @@
+measure,value
+Directed edges (SCC),353972
+Undirected segments,189972
+"Parallel edges (same from-to, kept; shortest used)",2
+OSM ways,32036
+One-way segments (one direction only),25974
+Directed edges outside SCC (full graph),6683

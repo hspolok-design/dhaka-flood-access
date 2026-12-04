@@ -1,0 +1,3 @@
+scenario,facilities,access_nodes,flooded_facilities,flooded_nodes,unreachable_facilities,unreachable_nodes,both,flooded_only,unreachable_only,flooded_only_with_origin_on_same_node,facilities_sharing_node,origins_on_a_hospital_node,pop_on_a_hospital_node,emergency_flooded,emergency_unreachable
+S2,275,264,4,4,11,11,4,0,7,0,22,17,42710.80548116407,2,5
+S3,275,264,23,20,22,20,20,3,2,3,22,17,42710.80548116407,5,5

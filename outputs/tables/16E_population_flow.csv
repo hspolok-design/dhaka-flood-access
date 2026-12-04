@@ -1,0 +1,11 @@
+step,hexagons,population
+Census 2022 total (DNCC + DSCC),NA,10278882
+Population in hexagons (scaled),5848,10278882
+Hexagons,5848,10278882
+Excluded: no road within 500 m,28,2607.696651950766
+Modeled (routing population),5820,10276274.30334805
+"Hexagon centroid outside its clipped polygon (kept, snapped from centroid)",0,0
+"Modeled, centroid in no RWI tile",250,73499.92525105324
+"Modeled, tile without RWI value",0,0
+Modeled and linked to an RWI tile (Table 6 population),5570,10202774.378096996
+RWI tiles used,73,NA

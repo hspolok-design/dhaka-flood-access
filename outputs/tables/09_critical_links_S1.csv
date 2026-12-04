@@ -1,0 +1,15 @@
+rank,rank_ph,rank_reconnect,rank_reconnect_alt,way_id,name,highway,len_m,flow,ph_recovered,ph_recovered_pct,pop_reconnected,pop_reconnected_alt
+1,1,1,1,1076240259,NA,living_street,13.3,0,0,NA,0,0
+2,2,2,2,1551971969,NA,service,110,0,0,NA,0,0
+3,3,3,3,320509597,NA,residential,286.3,0,0,NA,0,0
+4,4,4,4,523694688,NA,unclassified,160.2,0,0,NA,0,0
+5,5,5,5,575700629,NA,unclassified,167.8,0,0,NA,0,0
+6,6,6,6,593240032,NA,service,32,0,0,NA,0,0
+7,7,7,7,593240033,NA,service,874,0,0,NA,0,0
+8,8,8,8,593250931,NA,service,264.5,0,0,NA,0,0
+9,9,9,9,593250945,NA,service,197,0,0,NA,0,0
+10,10,10,10,593258944,NA,residential,173.2,0,0,NA,0,0
+11,11,11,11,593258950,NA,residential,354.7,0,0,NA,0,0
+12,12,12,12,593261019,NA,service,160.3,0,0,NA,0,0
+13,13,13,13,593261021,NA,service,722.8,0,0,NA,0,0
+14,14,14,14,593328784,NA,service,141.8,0,0,NA,0,0

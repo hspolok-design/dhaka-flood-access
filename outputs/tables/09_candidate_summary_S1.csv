@@ -1,0 +1,2 @@
+scenario,flooded_ways,ways_with_dry_flow,ways_any_ph_gain,ways_any_reconnection,ways_zero_gain,cut_off_single_node,cut_off_alt_rule,alt_radius_m
+S1,14,0,0,0,14,0,0,250

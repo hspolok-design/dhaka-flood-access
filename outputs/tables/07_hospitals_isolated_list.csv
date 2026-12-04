@@ -1,0 +1,37 @@
+scenario,name,emergency,on_fully_flooded_road,unreachable_from_any_origin
+S2,Aichi Hospital Ltd.,FALSE,TRUE,TRUE
+S2,Ashiyan Medical College Hospital,TRUE,TRUE,TRUE
+S2,"Bangladesh Eye Hospital, Mirpur",FALSE,FALSE,TRUE
+S2,Bangladesh Specialized Hospital,TRUE,FALSE,TRUE
+S2,SPBK Hospital & Diagnostic Center,FALSE,FALSE,TRUE
+S2,Labaid Specialized Hospital,TRUE,TRUE,TRUE
+S2,Liver Gastric Colorectal Specialized Hospital,TRUE,FALSE,TRUE
+S2,Monowara Hospital and Diagnostic Center,FALSE,FALSE,TRUE
+S2,Retired Government Employees Hospital,FALSE,TRUE,TRUE
+S2,Shaheed Monsur Ali medical college and hospital,TRUE,FALSE,TRUE
+S2,Uttara Central Hospital & Diagnostic Center,FALSE,FALSE,TRUE
+S3,"Al Helal Specialized Hospital, Dhaka",FALSE,TRUE,TRUE
+S3,"B.M. Hospital, Hospital",FALSE,TRUE,TRUE
+S3,Bangladesh ENT Hospital,FALSE,TRUE,TRUE
+S3,Bangladesh Medical College Hospital,TRUE,TRUE,FALSE
+S3,BNK Hospital Limited,FALSE,TRUE,TRUE
+S3,BRB Hospitals Limited,TRUE,TRUE,TRUE
+S3,Comfort Hospital,FALSE,TRUE,TRUE
+S3,"Dhaka Medical College Hospital, Government hospital, Secretariat Rd, Dhaka",TRUE,TRUE,TRUE
+S3,Dr. selim akond Eye hospital & phaco center,FALSE,TRUE,TRUE
+S3,"Friends Care Hospital Ltd, Hospital",FALSE,TRUE,TRUE
+S3,Renaissance Hospital & Research Institute Ltd.,FALSE,TRUE,FALSE
+S3,Liver Gastric Colorectal Specialized Hospital,TRUE,FALSE,TRUE
+S3,Monowara Hospital (Pvt.) Ltd.,FALSE,TRUE,TRUE
+S3,Mother Care Hospital,FALSE,TRUE,TRUE
+S3,Retired Government Employees Hospital,FALSE,TRUE,TRUE
+S3,Proshanti Hospital Limited,FALSE,TRUE,TRUE
+S3,Rainbow Heart Limited,FALSE,TRUE,FALSE
+S3,Retina Glaucoma Center & Superspecialty Eye Hospital,FALSE,TRUE,TRUE
+S3,Safa Marwa Hospital & Diagonstic Centre,FALSE,TRUE,TRUE
+S3,Samorita Hospital Ltd.,FALSE,TRUE,TRUE
+S3,"SIBL Foundation Hospital, Fattah Plaza, Panthapath, Dhaka",TRUE,TRUE,TRUE
+S3,Unihealth Specialised Hospital,TRUE,TRUE,TRUE
+S3,University Dental College and Hospital,FALSE,FALSE,TRUE
+S3,দীন মোঃ আই হসপিটাল এন্ড রিসার্স সেন্টার,FALSE,TRUE,TRUE
+S3,Mugda shishu and general hospital,FALSE,TRUE,TRUE

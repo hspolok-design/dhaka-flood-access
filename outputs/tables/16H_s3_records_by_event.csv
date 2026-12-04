@@ -1,0 +1,60 @@
+event,date,name,outlet,language,source,location_group
+3,2025-10-01,"Mouchak Market, Malibagh",bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,1
+3,2025-10-02,New Market,bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,2
+3,2025-10-01,"Rapa Plaza, Dhanmondi",bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,3
+3,2025-10-01,"Outdoor, DMCH",bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,4
+3,2025-10-01,"Board Office Road, Bakshi bazar",bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,5
+3,2025-10-01,Arambag NDC Road,bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,6
+3,2025-10-01,"DIT Road (Abul Hotel), Malibagh",bdnews24.com,English,https://bdnews24.com/bangladesh/c2dd7ed44327,7
+3,2025-10-01,Shukrabad,dhakatribune.com,English,https://www.dhakatribune.com/bangladesh/dhaka/392985/from-drizzle-to-disaster-life-underwater-in,8
+2,2025-09-21,Begum Rokeya Avenue,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,9
+2,2025-09-22,"Kalshi Road, Mirpur",bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,10
+2,2025-09-23,"503 Kazipara Madrasha Rd, Dhaka",bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,11
+2,2025-09-24,Senpara Parbata Lane,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,12
+2,2025-09-22,Rajarbagh,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,13
+2,2025-09-22,Green Road,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,14
+2,2025-09-22,Panthapath,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,15
+2,2025-09-22,Bijoy Sarani,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,16
+2,2025-09-22,Shantinagar,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,17
+2,2025-09-22,Bailey Road,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,18
+2,2025-09-22,Kakrail,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,19
+2,2025-09-22,Paltan,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,20
+2,2025-09-22,"Sat Masjid Road, Dhanmondi",bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,21
+2,2025-09-22,Pragati Sarani Road,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,22
+2,2025-09-22,Motijheel metro to Gopibagh,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,23
+2,2025-09-22,Mirpur 1,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,24
+2,2025-09-22,Ashkona,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,25
+2,2025-09-22,Kawlar Road,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,26
+2,2025-09-22,Airport Road,bdnews24.com,English,https://bdnews24.com/bangladesh/21dbcd3db879,27
+2,2025-09-22,Fakirapool,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,28
+2,2025-09-22,Karwan Bazar,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,29
+2,2025-09-22,Asad Gate,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,30
+2,2025-09-22,Jigatola,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,31
+2,2025-09-22,Manipuripara,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,32
+2,2025-09-22,Kalabagan,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,33
+2,2025-09-22,Rampura,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/downpour-turns-city-streets-into-rivers-one-dead-1758564907,34
+3,2025-10-01,Moghbazar,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/dhaka-records-years-heaviest-rain-witnesses-severe-waterlogging-1759341063,35
+3,2025-10-01,Bijoynagar,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/dhaka-records-years-heaviest-rain-witnesses-severe-waterlogging-1759341063,36
+4,2025-10-09,Azimpur,jugantor.com,Bangla,https://www.jugantor.com/capital/1013736,37
+4,2025-10-09,Mirpur-10,jugantor.com,Bangla,https://www.jugantor.com/capital/1013736,38
+4,2025-10-09,Mirpur-2,jugantor.com,Bangla,https://www.jugantor.com/capital/1013736,39
+4,2025-10-09,"Kazipara, Mirpur",jugantor.com,Bangla,https://www.jugantor.com/capital/1013736,40
+5,2026-05-13,Jatrabari,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/heavy-rain-triggers-waterlogging-in-city-1778693413,41
+5,2026-05-13,Sayedabad,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/heavy-rain-triggers-waterlogging-in-city-1778693413,42
+5,2026-05-13,Tikatuli,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/heavy-rain-triggers-waterlogging-in-city-1778693413,43
+5,2026-05-13,Khilgaon,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/heavy-rain-triggers-waterlogging-in-city-1778693413,44
+5,2026-05-13,Mirpur-11,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/heavy-rain-triggers-waterlogging-in-city-1778693413,45
+6,2026-07-13,Agargaon,bangla.bdnews24.com,Bangla,https://bangla.bdnews24.com/bangladesh/b0e311b006a1,46
+6,2026-07-13,Shahjadpur,bangla.bdnews24.com,Bangla,https://bangla.bdnews24.com/bangladesh/b0e311b006a1,47
+6,2026-07-13,"Kajla, Jatrabari",bangla.bdnews24.com,Bangla,https://bangla.bdnews24.com/bangladesh/b0e311b006a1,48
+6,2026-07-13,Mirpur-13,bangla.bdnews24.com,Bangla,https://bangla.bdnews24.com/bangladesh/b0e311b006a1,49
+6,2026-07-13,"Nazimuddin Road, Bangshal",bangla.bdnews24.com,Bangla,https://bangla.bdnews24.com/bangladesh/b0e311b006a1,50
+1,2025-05-29,Banani Chairman Bari,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/waterlogging-causes-citywide-traffic-paralysis-1748628659,51
+1,2025-05-29,Kakoli,today.thefinancialexpress.com.bd,English,https://today.thefinancialexpress.com.bd/print/waterlogging-causes-citywide-traffic-paralysis-1748628659,52
+6,2026-07-12,Science Lab,banglatribune.com,Bangla,https://www.banglatribune.com/956767,53
+6,2026-07-12,Dholaikhal,banglatribune.com,Bangla,https://www.banglatribune.com/956767,54
+6,2026-07-12,Elephant Road,banglatribune.com,Bangla,https://www.banglatribune.com/956767,55
+6,2026-07-12,Mugda,jugantor.com,Bangla,https://www.jugantor.com/capital/1125907,56
+6,2026-07-12,Maniknagar,jugantor.com,Bangla,https://www.jugantor.com/capital/1125907,57
+6,2026-07-12,Goran,jugantor.com,Bangla,https://www.jugantor.com/capital/1125907,58
+6,2026-07-12,Taltala,jugantor.com,Bangla,https://www.jugantor.com/capital/1125907,59

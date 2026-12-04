@@ -1,0 +1,15 @@
+measure,value
+Sampling unit,undirected graph segment with midpoint inside the city
+Hotspots within 150 m of S2 road,8
+Hotspots (n),59
+Control segments (n),2000
+Control hit rate,0.305
+Controls that are themselves S2-flooded (%),11.95
+Ratio,0.445
+Block bootstrap 95% low,0.11
+Block bootstrap 95% high,0.89
+Hotspot blocks,25
+Control blocks,90
+Event bootstrap 95% low,0.169
+Event bootstrap 95% high,0.653
+Events,6

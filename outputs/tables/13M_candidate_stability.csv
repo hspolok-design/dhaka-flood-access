@@ -1,0 +1,3 @@
+scenario,flooded_ways_with_dry_flow,candidates_main,candidates_extra_tested,extra_entering_top10_by_ph,extra_entering_top10_by_reconnect,best_extra_ph,tenth_main_ph,best_extra_reconnect,tenth_main_reconnect
+S2,1557,200,200,0,3,575.9496920252221,1365.8669721843241,10203.964097693364,6926.929119301808
+S3,421,200,200,0,5,130.54857389192418,186.79029777495919,3160.829216498684,3097.929139877558

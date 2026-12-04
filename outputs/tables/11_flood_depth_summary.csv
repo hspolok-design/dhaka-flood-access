@@ -1,0 +1,29 @@
+measure,value
+Paper S2 elevation threshold (m),3.52
+Observed-flooded roads: elevation p10 (m),0
+p25,2.4
+median,3.14
+p75,3.95
+p90,4.31
+Share of observed-flooded road length below the paper threshold,0.572
+Base rate: share of all road length observed flooded,0.001
+"Best-fit percentile (max F1, S2 rule)",0.08
+Best-fit threshold (m),2.93
+Best-fit precision,0.007
+Best-fit recall,0.481
+Paper S2 flag: precision,0.005
+Paper S2 flag: recall,0.53
+Water surface on flooded roads: p25 (m),2.6
+median,2.863
+p75,3.577
+Depth on flooded roads: p25 (m),0
+median,0
+p75,0.095
+p90,0.526
+"Depth giving 25% speed, Pregnolato (m)",0.159
+Share of flooded road length deeper than 0.30 m (impassable),0.144
+Share of flooded road length at or below the 25%-speed depth,0.793
+Road length sampled (km),5833.3
+Observed-flooded road length (km),8.3
+Observed-flooded length below elevation threshold (km),4.75
+Observed-flooded length flagged by full S2 rule (km),4.4

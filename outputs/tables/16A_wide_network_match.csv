@@ -1,0 +1,10 @@
+measure,value
+Wide edges (directed),464383
+Edges matched to main network,353446
+Edges inside 2 km area not matched,4182
+Edges in the 2-5 km ring,106755
+Road km in the ring,1869.332645036292
+Ring km flooded by S2 rule,352.5932075738854
+Ring km flooded by S3 rule,0
+"Main-area km flooded, S2",897.0219339536126
+"Main-area km flooded, S3",160.99764983239825

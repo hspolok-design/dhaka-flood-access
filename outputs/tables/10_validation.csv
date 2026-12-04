@@ -1,0 +1,3 @@
+scenario,n_hotspots,hotspot_hit_rate,random_road_hit_rate,ratio,p_value_binom
+S1,59,0,0,NA,1
+S2,59,0.136,0.301,0.45,0.999

@@ -1,0 +1,10 @@
+measure,value
+"Threshold, count of segments (m)",3.4710227489471435
+Threshold if weighted by length (m),3.520265817642212
+"Segments used for percentile (undirected, incl. 2 km buffer)",189972
+S2 total (km),881.3530993614668
+Elevation rule only (km),754.5809658140001
+TPI rule only (km),93.10697476511747
+Both rules (km),33.66515878234921
+S2 km with midpoint in the 2 km buffer (outside city),392.09402158912405
+"Exempted before routing (km, all reasons)",54.42154164470765

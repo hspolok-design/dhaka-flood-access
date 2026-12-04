@@ -1,0 +1,8 @@
+measure,value
+Residents whose nearest emergency hospital is DMCH (dry),47553.30179675837
+Their share of emergency PH lost under S3 slow (%),0.3007888024127356
+"Their mean extra time to emergency care, S3 slow (min)",0.29318708855946385
+"Mean extra time to emergency care, all other residents (min)",0.4517875330541451
+"Emergency PH / any-hospital PH, S3 slow",2.379160462652288
+DMCH on fully flooded road in S3,1
+DMCH unreachable from any origin in S3,1

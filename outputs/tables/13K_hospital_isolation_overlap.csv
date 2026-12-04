@@ -1,0 +1,3 @@
+scenario,on_flooded_road_only,unreachable_only,both,hospitals_sharing_a_vertex,pop_zero_length_dry_trip
+S2,0,7,4,22,42710.80548116407
+S3,3,2,20,22,42710.80548116407

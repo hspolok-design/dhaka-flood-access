@@ -1,0 +1,4 @@
+measure,value
+Sampled origins,300
+Max |forward - reverse search| nearest hospital (min),2.842170943040401e-14
+Max |forward - reported| hospitals within 30 min,0

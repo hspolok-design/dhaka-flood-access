@@ -1,0 +1,5 @@
+unit,census_2022,worldpop_raw,scaling_factor,population_modelled,hexagons
+Dhaka North City Corporation,5979537,4206974.397,1.421,5979537,3923
+Dhaka South City Corporation,4299345,2576624.472,1.669,4299345,1925
+Edge hexagons (centre outside both corporations),NA,0,1.515,0,0
+Total,10278882,6783598.87,NA,10278882,5848

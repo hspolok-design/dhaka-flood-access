@@ -1,0 +1,9 @@
+measure,value
+Sample points,240480
+Segments longer than 2 x step (n),21459
+"Elevation rule, midpoint (km)",835.4521582665506
+"Elevation rule, >= 50% of sampled length (km)",845.8836703610232
+Both (km),828.0753363262947
+Midpoint only (km),7.376821940255805
+Sampling only (km),17.80833403472853
+Agreement (% of km flagged by either),97.04836258068637

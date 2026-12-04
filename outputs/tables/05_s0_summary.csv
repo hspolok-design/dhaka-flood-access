@@ -1,0 +1,7 @@
+measure,value
+Population analysed,10276274.3
+Mean time to nearest hospital (min),5.88
+Mean time to nearest emergency hospital (min),8.87
+Population > 15 min from a hospital (%),6.17
+Population > 30 min from an emergency hospital (%),0.81
+Mean hospitals reachable in 30 min,121.89

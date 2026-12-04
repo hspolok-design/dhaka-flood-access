@@ -1,0 +1,15 @@
+# Large or licensed raw inputs (see data/DOWNLOAD.md)
+data/raw/*.osm.pbf
+data/raw/worldpop.tif
+data/raw/fabdem/
+data/raw/hdx_admin/
+data/raw/hotosm/
+data/raw/rwi_bangladesh.csv
+data/processed/
+outputs/logs/
+outputs/maps/
+figure_code/fonts/*.ttf
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/

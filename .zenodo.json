@@ -1,0 +1,15 @@
+{
+  "title": "Code and data for: Flood scenarios and modeled road access to hospitals in Dhaka: Critical roads and area-level wealth gradients",
+  "upload_type": "software",
+  "description": "R and Python code, input lists, derived data and output tables for a study of modeled road access to hospitals in Dhaka North and Dhaka South City Corporations under three flood scenarios (S1 Sentinel-1 detection, S2 terrain-based, S3 news-reported waterlogging hotspots), with slow and closure variants, critical flooded roads and area-level wealth gradients. See README.md for the run order and DATA_LICENSE.md for data terms.",
+  "creators": [
+    {
+      "name": "Polok, Md Hamim Sheikh",
+      "affiliation": "Bangladesh University of Engineering and Technology (BUET)"
+    }
+  ],
+  "keywords": ["flooding", "hospital accessibility", "road network", "critical links", "Relative Wealth Index", "Dhaka"],
+  "license": "MIT",
+  "language": "eng",
+  "version": "1.0.0"
+}

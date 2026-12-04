@@ -1,0 +1,15 @@
+scenario,destination,mean_time_min,pop_over_30min_pct,pop_cut_off,pop_cut_off_pct,pop_hours_lost,mean_extra_min
+S0,any hospital,5.88,0.19,0,0,0,0
+S1,any hospital,5.88,0.19,0,0,0,0
+S2,any hospital,5.77,0.89,1622974.61,15.79,115712.9,0.8
+S3,any hospital,6.08,0.2,400207.23,3.89,14248.39,0.09
+S1_slow,any hospital,5.88,0.19,0,0,0,0
+S2_slow,any hospital,7.53,2.76,0,0,281041.08,1.64
+S3_slow,any hospital,6.07,0.2,0,0,32470.49,0.19
+S0,emergency hospital,8.87,0.81,0,0,0,0
+S1,emergency hospital,8.87,0.81,0,0,0,0
+S2,emergency hospital,8.57,1.92,1647277.28,16.03,116903.29,0.81
+S3,emergency hospital,9.37,1.09,403312.17,3.92,57737.73,0.35
+S1_slow,emergency hospital,8.87,0.81,0,0,0,0
+S2_slow,emergency hospital,10.66,5.56,0,0,306879.73,1.79
+S3_slow,emergency hospital,9.32,1.09,0,0,77252.51,0.45

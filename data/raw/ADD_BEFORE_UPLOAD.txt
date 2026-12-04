@@ -1,6 +1,0 @@
-Copy these files from the project folder on your computer into data/raw/,
-then delete this note before uploading:
-
-  s1_flood_mask.tif
-  s1_flood_mask_lenient.tif
-  s1_flood_mask_strict.tif

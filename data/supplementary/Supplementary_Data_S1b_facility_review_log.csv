@@ -1,0 +1,59 @@
+﻿id,name,action,reason,type_before,keep_before,emergency_before
+142.0,Bangladesh Shishu Hospital & Institute,removed (duplicate),same facility as id 138 (Bangladesh Shishu Hospital And Institute),hospital,yes,no
+564.0,The Barakah General Hospital Limited,removed (duplicate),"same facility as id 561 (The Barakah General Hospital Limited,)",hospital,yes,yes
+294.0,Ma o Shishu Shashtho Hospital,removed (duplicate),same facility as id 397 (Ma o Shishu Shashtho Hospital),hospital,yes,no
+322.0,Prime Hospital,removed (duplicate),same facility as id 333 (Prime Hospital),clinic,yes,
+679.0,radda,removed (duplicate),same facility as id 678 (RADDA),hospital,yes,no
+252.0,Samorita Hospital Ltd.,removed (duplicate),same facility as id 251 (Samorita Hospital Ltd.),hospital,yes,no
+619.0,"SPBK Hospital And Diagnostic Center, Hospital",removed (duplicate),same facility as id 624 (SPBK Hospital & Diagnostic Center),hospital,yes,no
+438.0,Ali Asgar Hospital,removed (duplicate),same facility as id 437 (Asgar Ali Hospital),hospital,yes,no
+671.0,Continental Hospital,removed (duplicate),same facility as id 673 (Continental Hospital PLC),hospital,yes,no
+113.0,National Medical Institute of CardioVascular Diseases,removed (duplicate),same facility as id 112 (National Institute of CardioVascular Diseases (NICVD)),hospital,yes,no
+610.0,Green Life Medical College,removed (duplicate),same facility as id 608 (Green Life Medical College Hospital),hospital,yes,no
+261.0,Al-Noor Eye Hospital Unit-2,removed (duplicate),same facility as id 260 (Al-Noor Eye Hospital),hospital,yes,no
+622.0,National Heart Foundation (Women & Child Cardiac Unit),removed (duplicate),same facility as id 623 (National Heart Foundation Hospital & Research Institute),hospital,yes,no
+531.0,"Vet Rx Pet Health Center, 210, Kataban Market",removed (not a health facility),"veterinary clinic, not a human health facility",hospital,yes,no
+150.0,Dhaka Central International Nursing College & Institute,removed (not a health facility),"nursing college, not a health facility",hospital,yes,no
+240.0,Akij Insaf Diagnostic and Consultation Center,reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+408.0,Asia Health Care and Diagonistic Centre(এসিয়া হেলথ কেয়ার অ্যান্ড ডায়াগনিস্টিক সেন্টার),reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+354.0,Delta Diagnostic centre,reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+341.0,"Health Care Digital Diagnostic Center, Hospital",reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+39.0,"Ibn Sina Diagnostic & Consultation Center, Building-1",reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+597.0,IBN Sina Diagonistic and Imaging Centre,reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+235.0,"Ibn Sina Diagnostic and Consultation Center, Malibagh",reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+432.0,"LabAid Limited (Diagnostic), Hospital, Doyagonj New Rd, Dhaka",reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+690.0,Popular Diagnostic Center Ltd Unit-2,reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+633.0,Square hospital Consultation and Diagnostic centre,reclassified hospital -> clinic,consultation and diagnostic centre,hospital,yes,no
+696.0,DigiLab Medical Services Ltd.,reclassified hospital -> clinic,diagnostic laboratory,hospital,yes,no
+675.0,"Medinova Medical Services, Mirpur 10",reclassified hospital -> clinic,diagnostic centre,hospital,yes,no
+174.0,National Institute of Laboratory Medicine & Referral Centre,reclassified hospital -> clinic,laboratory and referral centre,hospital,yes,no
+541.0,BMU Surgery OPD,reclassified hospital -> clinic,outpatient department,hospital,yes,no
+543.0,"BSMMU Outdoor 1 (Medicine), Hospital, BSMMU, Shahbagh Rd, Dhaka",reclassified hospital -> clinic,outpatient department,hospital,yes,no
+540.0,Medicine and Dental OPD PG Hospital,reclassified hospital -> clinic,outpatient department,hospital,yes,no
+680.0,"Government Outdoor Dispensary mirpur 10 (GPD), Hospital",reclassified hospital -> clinic,outpatient dispensary,hospital,yes,no
+621.0,"Sorkari Bohi:Bivagio Dispensary, Government hospital",reclassified hospital -> clinic,outpatient dispensary,hospital,yes,no
+618.0,Amin Bazar Sub Centre,reclassified hospital -> clinic,primary care sub-centre,hospital,yes,no
+289.0,Nagar Sastho Kendro,reclassified hospital -> clinic,urban primary health centre,hospital,yes,no
+501.0,Nogor Shasto kendro,reclassified hospital -> clinic,urban primary health centre,hospital,yes,no
+626.0,NHN Gulshan Shasthoseba Kendra,reclassified hospital -> clinic,urban primary health centre,hospital,yes,no
+218.0,"Urban Health Center, Hospital",reclassified hospital -> clinic,urban primary health centre,hospital,yes,no
+599.0,Urban Primary Health Care Center,reclassified hospital -> clinic,urban primary health centre,hospital,yes,no
+516.0,"T&T Colony Clinic, Government hospital",reclassified hospital -> clinic,outpatient clinic,hospital,yes,no
+611.0,"Surjer Hasi Vaccination Centre, Hospital",reclassified hospital -> clinic,vaccination centre,hospital,yes,no
+677.0,"Radda MCH-FP Centre (Mirpur-10), Hospital",reclassified hospital -> clinic,maternal and child health / family planning centre,hospital,yes,no
+678.0,RADDA,reclassified hospital -> clinic,maternal and child health / family planning centre,hospital,yes,no
+16.0,মেরী স্টোপস স্বাস্থ্য কেন্দ্র,reclassified hospital -> clinic,primary health centre,hospital,yes,no
+277.0,"icddr,b TB Screening and Treatment Centre, Rampura",reclassified hospital -> clinic,TB screening centre,hospital,yes,no
+343.0,Apollo Medicine And Dental Corner,reclassified hospital -> clinic,medicine and dental corner,hospital,yes,no
+587.0,"Malibag Dental Clinic, Hospital",reclassified hospital -> clinic,dental clinic,hospital,yes,no
+575.0,"Mukul Dental Clinic, Hospital, Green Square Road, Dhaka",reclassified hospital -> clinic,dental clinic,hospital,yes,no
+522.0,Sazzad's Amazing Dental,reclassified hospital -> clinic,dental clinic,hospital,yes,no
+447.0,Homeo Aroggo niketon,reclassified hospital -> clinic,homeopathy clinic,hospital,yes,no
+332.0,Uk Physiotherapy and Rehabilitation Center,reclassified hospital -> clinic,physiotherapy centre,hospital,yes,no
+429.0,Sristy Madokasokti Punorbason Kendra,reclassified hospital -> clinic,drug rehabilitation centre,hospital,yes,no
+175.0,National Center for Hearing and Speech for Children (SAHIC),reclassified hospital -> clinic,hearing and speech centre,hospital,yes,no
+495.0,Shahid Dr. Mohammad Murtoza Medical Center,reclassified hospital -> clinic,university medical centre (outpatient),hospital,yes,no
+711.0,Ramakrishna Mission Medical Service Center,reclassified hospital -> clinic,charitable medical service centre,hospital,yes,no
+,Sristy Madokashokti Niramoy O Poramorsho Kendro,reclassified hospital -> clinic,drug rehabilitation centre,hospital,yes,no
+545.0,BIRDEM General Hospital,emergency set to yes,BIRDEM General Hospital runs a 24-h emergency department,hospital,yes,
+287.0,Al-Rajhi Hospital (Pvt.) Ltd.,emergency set to no,blank in review; no 24-h emergency confirmed (please verify),hospital,yes,

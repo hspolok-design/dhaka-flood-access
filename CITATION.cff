@@ -9,8 +9,12 @@ authors:
   - family-names: Polok
     given-names: Md Hamim Sheikh
     affiliation: "Department of Civil Engineering, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-  # Add co-authors here in the same format, in the order used in the article.
+    # orcid: "https://orcid.org/0009-0001-2626-1319"
+  - family-names: Islam
+    given-names: Mohammad Rashedul
+    affiliation: "Department of Civil Engineering, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh"
+    # orcid: "https://orcid.org/0009-0000-6240-4375"
+
 keywords:
   - flooding
   - hospital accessibility

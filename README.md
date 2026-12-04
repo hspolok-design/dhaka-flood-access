@@ -2,7 +2,7 @@
 
 Code and data for the article:
 
-> Polok, M. H. S. (2026). *Flood scenarios and modeled road access to hospitals in Dhaka: Critical roads and area-level wealth gradients*. Manuscript under review.
+> Polok, M. H. S. & Islam, M. R. (2026). *Flood scenarios and modeled road access to hospitals in Dhaka: Critical roads and area-level wealth gradients*. Manuscript under review.
 
 Archived version (all versions): https://doi.org/10.5281/zenodo.24839370
 
